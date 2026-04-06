@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f5f1e8;
+  color: #1a1a1a;
+  font-family: 'Lora', serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.5px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 18px;
+}
+.reading-mode article {
+  max-width: 680px;
+}
+
+.reading-mode p {
+  font-size: 20px;
+  line-height: 2;
+}
+
+.reading-mode h1 {
+  font-size: 56px;
+}
+
+.reading-mode img {
+  filter: contrast(1.05);
+}
+
+.reading-mode nav {
+  display: none;
+}
